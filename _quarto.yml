@@ -17,6 +17,8 @@ website:
         text: "Weekly Notes"
       - href: assignments/index.qmd
         text: "Assignments"
+      - href: https://steelekatie.github.io/philly-development-displacement/
+        text: Final Project
     right:
       - icon: github
         href: https://github.com/steelekatie/MUSA-5080-portfolio
