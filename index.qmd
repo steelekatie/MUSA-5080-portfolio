@@ -22,6 +22,7 @@ I'm a student in the Data Science MSE program at Penn; my background is in econo
 
 - **[Weekly Notes](weekly-notes/index.qmd)** — what I'm learning each week
 - **[Assignments](assignments/index.qmd)** — analyses completed for the course
+- - **[Final Project](https://steelekatie.github.io/philly-development-displacement/){target="_blank"}** — predicting where new construction meets displacement risk in Philadelphia (group project)
 - **[About](about.qmd)** — more background and how to reach me
 
 
