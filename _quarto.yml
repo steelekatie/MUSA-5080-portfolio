@@ -2,6 +2,9 @@ project:
   type: website
   output-dir: docs
   execute-dir: project
+  render:
+    - "*.qmd"
+    - "!practice/"
 
 website:
   title: "Katie Steele - MUSA 5080 Portfolio"
@@ -19,6 +22,8 @@ website:
         text: "Assignments"
       - href: https://steelekatie.github.io/philly-development-displacement/
         text: Final Project
+        target: _blank
+
     right:
       - icon: github
         href: https://github.com/steelekatie/MUSA-5080-portfolio
