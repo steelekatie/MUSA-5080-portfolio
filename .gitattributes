@@ -1,0 +1,4 @@
+docs/** linguist-generated
+_freeze/** linguist-generated
+*.html linguist-generated
+*.qmd linguist-language=R
